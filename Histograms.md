@@ -18,12 +18,22 @@ Most Histograms in practice are serial Histograms
 - **Trivial Histogram**
   - End-Biased
   - Each Bucket holds a single value
+- **Equi Sum**
+  - "Equal Sum" [of buckets ranges | of bucket aggregates]
+  - is either Equi Width or Equi Height
+
 - **Equi Width**
   - Serial
   - Aggregate over each Bucket is the same
+
+![Equi Width Example](https://raw.githubusercontent.com/wiki/rrcomtech/hyrise-histograms/img/equi-width-example.png)
+
 - **Equi Height**
   - Serial
   - Buckets hold partitions of the data range
+
+![Equi Height Example](https://raw.githubusercontent.com/wiki/rrcomtech/hyrise-histograms/img/equi-height-example.png)
+
 - **Spline Based**
   - Serial
   - inspired by piece-wise linear approximation
