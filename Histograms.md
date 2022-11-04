@@ -47,4 +47,4 @@ Most Histograms in practice are serial Histograms
   - computing the optimal bucket partitioning is very expensive
     - impractical and not usable
 
-![V-Optimal Histogram](https://www.researchgate.net/profile/Dariusz-Augustyn/publication/263377340/figure/fig3/AS:296084908855305@1447603551193/Classical-V-optimal-histogram-shown-along-the-X-distribution-support-the-number-of.png)
+![V-Optimal Histogram](https://raw.githubusercontent.com/wiki/rrcomtech/hyrise-histograms/img/v-optimal-histogram.png)
