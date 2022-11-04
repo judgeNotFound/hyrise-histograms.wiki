@@ -8,8 +8,8 @@ This is used for the optimizer to find the most suitable execution order for a q
 ## Partition Classes
 
 There are two partition classes, which define how buckets look like:
-- Serial Histograms: Buckets are not limited in size; Buckets represent "groups" of elements of data
-- End-Biased: Buckets are singleton, i.e., contain only a single element. 
+- **Serial Histograms**: Buckets are not limited in size; Buckets represent "groups" of elements of data
+- **End-Biased**: Buckets are singleton, i.e., contain only a single element. 
 
 Most Histograms in practice are serial Histograms
 
