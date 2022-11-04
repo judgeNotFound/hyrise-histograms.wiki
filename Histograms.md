@@ -46,3 +46,5 @@ Most Histograms in practice are serial Histograms
   - optimal histograms for estimating the result size of most queries
   - computing the optimal bucket partitioning is very expensive
     - impractical and not usable
+
+![V-Optimal Histogram](https://www.researchgate.net/profile/Dariusz-Augustyn/publication/263377340/figure/fig3/AS:296084908855305@1447603551193/Classical-V-optimal-histogram-shown-along-the-X-distribution-support-the-number-of.png)
